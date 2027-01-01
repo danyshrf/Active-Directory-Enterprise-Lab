@@ -38,6 +38,24 @@ In ADUC:
 4. Set the username.
 5. Set a temporary password.
 6. Select User must change password at next logon.
-For this lab, use fictional employee details only.
 6. Assign employees to security groups
-Now open each employee's account → Member Of → Add.
+open each employee account → Member Of → Add.
+
+Assign:
+User	    Security group
+rahul.it	    GG_IT
+anjali.hr	    GG_HR
+arun.finance	GG_Finance
+priya.mgmt	    GG_Management
+This creates a relationship:
+```bash
+Rahul
+  |
+  v
+GG_IT
+  |
+  v
+IT Department Resources
+```
+
+
