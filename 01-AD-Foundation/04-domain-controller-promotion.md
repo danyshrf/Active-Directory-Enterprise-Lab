@@ -29,7 +29,7 @@ Open Server Manager
 2. Click Manage (top-right).
 3. Select Add Roles and Features.
 4. Click Next.
-
+```text
 Step B — Installation type
 Select: Role-based or feature-based installation
 Step C — Select destination server
@@ -59,7 +59,7 @@ Domain functional level	- Windows Server 2016
 Domain Name System (DNS) - Checked
 Global Catalog (GC) - Checked
 Read Only Domain Controller (RODC) - Unchecked
-
+```
 
 *Step C — DSRM Password*
 Create it
