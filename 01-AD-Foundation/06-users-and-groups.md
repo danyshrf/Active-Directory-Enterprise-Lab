@@ -21,7 +21,7 @@ Select:
 - Group scope: Global
 - Group type: Security
 
-5. Created first employee accounts
+### Created first employee accounts
 
 Employee	Username	Department
 Rahul	    rahul.it	IT
