@@ -1,10 +1,12 @@
 **OU hierarchy**
+
+```text
 ad.wale.test
 |
 |___WALE
    |
    |_____Users
-   |   |__ ITq
+   |   |__ IT
    |   |__ HR
    |   |__ Finance
    |   |__ Management
@@ -23,6 +25,4 @@ ad.wale.test
    |______Service Accounts
    |
    |______Admin Accounts
-
-
-   
+``` 
