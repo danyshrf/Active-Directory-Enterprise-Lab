@@ -86,5 +86,16 @@ Get-ADUser -Filter "Name -like '*Anjali*'" -SearchBase "OU=HR,OU=Users,OU=NEXUS,
 # Check Rahul's group membership
 Get-ADPrincipalGroupMembership -Identity "rahul.it" | Select-Object Name
 
+#Check Arun's group membership
+Get-ADPrincipalGroupMembership -Identity "arun.fin" | Select-Object Name
+
+#Disable Rahul's account
+Disable-ADAccount -Identity "rahul.it"
+
+#to verify it is disabled in Powershell run
+Get-ADUser -Identity "rahul.it" | Select-Object Name, Enabled
+
+
+
 
 ```
