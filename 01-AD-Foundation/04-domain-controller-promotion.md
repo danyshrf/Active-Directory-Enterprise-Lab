@@ -90,8 +90,9 @@ Get-ADForest
 Get-Service DNS,NTDS,Netlogon
 ```
 
-**6. Troubleshooting**
-I faced a issue where i cant ping 192.168.50.1 which is my host device and i found the culprit is windows firewall is blocking it 
+### **6. Troubleshooting**
+
+-I faced a issue where i cant ping 192.168.50.1 which is my host device and i found the culprit is windows firewall is blocking it 
 
 Each machine on a network has its own independent firewall that only filters traffic entering or leaving that specific OS. When you ping from one machine to another, the packet goes out of the sender, crosses the VMnet2 virtual switch, and hits the receiver's firewall- where Windows drops it unless an inbound rule explicitly allows it.
 
