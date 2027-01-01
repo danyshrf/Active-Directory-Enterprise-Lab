@@ -58,4 +58,33 @@ GG_IT
 IT Department Resources
 ```
 
+*Verification using pwerShell Commands*
 
+```bash
+Import-Module ActiveDirectory
+
+# List company OUs
+Get-ADOrganizationalUnit -Filter * |
+Select-Object Name, DistinguishedName
+
+# List employees
+Get-ADUser -Filter * -SearchBase "OU=Users,OU=NEXUS,DC=ad,DC=nexus,DC=test"
+
+# List security groups
+Get-ADGroup -Filter * -SearchBase "OU=Groups,OU=NEXUS,DC=ad,DC=nexus,DC=test"
+
+# Check Rahul's group membership
+Get-ADPrincipalGroupMembership rahul.it |
+Select-Object Name
+
+# Search for Rahul in IT OU
+Get-ADUser -Filter "SamAccountName -eq 'rahul.it'" -SearchBase "OU=IT,OU=Users,OU=NEXUS,DC=ad,DC=nexus,DC=test"
+
+#Search for Anjali in HR OU
+Get-ADUser -Filter "Name -like '*Anjali*'" -SearchBase "OU=HR,OU=Users,OU=NEXUS,DC=ad,DC=nexus,DC=test"
+
+# Check Rahul's group membership
+Get-ADPrincipalGroupMembership -Identity "rahul.it" | Select-Object Name
+
+
+```
