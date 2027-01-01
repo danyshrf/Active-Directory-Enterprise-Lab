@@ -58,6 +58,10 @@ GG_IT
 IT Department Resources
 ```
 
+- **Global:** Groups accounts from the same domain and can be assigned permissions in any domain within the forest. Best for role- or department-based memberships (for example, GG_HR_Staff).
+- **Domain Local:** Primarily used to assign permissions to resources (folders, printers, shares) within one domain. Can include members from any domain in the forest (and trusted domains), plus Global and Universal groups.
+- **Universal:** Spans multiple domains in a forest and can be granted permissions in any domain. Best for cross-domain teams or reporting, though heavy membership churn can increase Global Catalog replication traffic
+
 *Verification using pwerShell Commands*
 
 ```bash
@@ -95,7 +99,7 @@ Disable-ADAccount -Identity "rahul.it"
 #to verify it is disabled in Powershell run
 Get-ADUser -Identity "rahul.it" | Select-Object Name, Enabled
 
-
-
+#Enable Rahul's account
+Enable-ADAccount -Identity "rahul.it"
 
 ```
