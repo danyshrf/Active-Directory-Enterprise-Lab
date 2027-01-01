@@ -1,0 +1,43 @@
+**security groups**
+
+Instead of assigning permissions individually to employees, we assign employees to security groups and grant permissions to those groups.
+
+I Created these groups inside My WALE → Groups OU:
+Group name	    Group scope	  Group type
+GG_IT	        Global	       Security
+GG_HR	        Global	       Security
+GG_Finance	    Global	       Security
+GG_Management	Global	       Security
+
+*Why Global Security groups?*
+
+They represent employees belonging to a particular department. We can later use these groups to control access to shared folders and other resources.
+
+then create these four groups through ADUC:
+
+Right-click Groups → New → Group.
+
+Select:
+- Group scope: Global
+- Group type: Security
+
+5. Created first employee accounts
+
+Employee	Username	Department
+Rahul	    rahul.it	IT
+Anjali	    anjali.hr	HR
+Arun	    arun.finance    Finance
+Priya	    priya.mgmt	    Management
+
+I Created each account inside its corresponding departmental OU.
+
+In ADUC:
+1. Right-click the department OU.
+2. Select New → User.
+3. Enter the employee's name.
+4. Set the username.
+5. Set a temporary password.
+6. Select User must change password at next logon.
+For this lab, use fictional employee details only.
+6. Assign employees to security groups
+Now open each employee's account → Member Of → Add.
