@@ -21,13 +21,14 @@ Select:
 - Group scope: Global
 - Group type: Security
 
-### Created first employee accounts
-
-Employee	Username	Department
-Rahul	    rahul.it	IT
-Anjali	    anjali.hr	HR
+### 1.Created first employee accounts
+```text
+Employee	Username	      Department
+Rahul	    rahul.it	      IT
+Anjali	    anjali.hr	    HR
 Arun	    arun.finance    Finance
 Priya	    priya.mgmt	    Management
+```
 
 I Created each account inside its corresponding departmental OU.
 
@@ -42,11 +43,13 @@ In ADUC:
 open each employee account → Member Of → Add.
 
 Assign:
+```text
 User	    Security group
 rahul.it	    GG_IT
 anjali.hr	    GG_HR
 arun.finance	GG_Finance
 priya.mgmt	    GG_Management
+```
 This creates a relationship:
 ```bash
 Rahul
