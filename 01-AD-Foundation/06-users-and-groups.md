@@ -1,4 +1,4 @@
-**security groups**
+## **security groups**
 
 Instead of assigning permissions individually to employees, we assign employees to security groups and grant permissions to those groups.
 
