@@ -80,3 +80,22 @@ Keep the default locations for:
 *Step G — Review and Install*
 
 Restart DC01.
+
+**5. Verification**
+```bash
+Get-ADDomain
+
+Get-ADForest
+
+Get-Service DNS,NTDS,Netlogon
+```
+
+**6. Troubleshooting**
+I faced a issue where i cant ping 192.168.50.1 which is my host device and i found the culprit is windows firewall is blocking it 
+
+Each machine on a network has its own independent firewall that only filters traffic entering or leaving that specific OS. When you ping from one machine to another, the packet goes out of the sender, crosses the VMnet2 virtual switch, and hits the receiver's firewall- where Windows drops it unless an inbound rule explicitly allows it.
+
+
+1.Outbound (Usually Allowed): By default, Windows Firewall allows all outbound traffic. When dc01 runs ping 192.168.50.1, dc01 's own firewall lets the ping leave freely.
+
+2.Inbound at the Target (Blocked by Default): The packet travels across VMnet2 and arrives at the target ( 192.168.50.1). Because Windows sees a new virtual network as an untrusted Public network, the target's firewall blocks incoming ICMP Echo Requests ( ICMPv4- In) to keep the machine invisible to potential attackers.
